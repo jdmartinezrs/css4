@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+header{
+  padding: 20px;
+}
+
+.Logo-header {
+  display: inline-block;  
+  vertical-align: middle; 
+  margin-left: 19%;
+}
+
+.Logo-header img {
+  height: 40px;
+  vertical-align: middle;
+}
+
+.Logo-header h2 {
+  display: inline-block;
+  margin-left: 10px;
+  font-size: 18px;
+  vertical-align: middle;
+  font-family: "Jost", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 80px;
+  font-style: normal;
+  font-size: 1.5rem;
+  
+}
+
+
+.Menu {
+  display: inline-block;  
+  list-style: none;
+  margin-left: 20%; 
+  
+
+}
+
+.Menu li {
+  display: inline-block;  
+  padding: 15px;
+  margin-right: 20px; /* separa los items entre sí */
+}
+
+.SingUp{
+  background-color: #64b5f6;
+  border-radius: 15px;
+  padding: 10px 20px;
+  color: #fff; 
+}
